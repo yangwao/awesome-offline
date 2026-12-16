@@ -56,6 +56,7 @@ is a place to discuss offline web related technologies, get help and find out mo
 
 #### Software
 
+* [Unshut](https://github.com/KyleClouthier/unshut) - Offline meaning search over big libraries (all of English Wikipedia in one file), plus a web app that answers questions on the phone with no connection.
 * [GunDB](https://github.com/amark/gun) - A realtime, decentralized, offline-first, graph database engine
 * [Hood.ie](https://github.com/hoodiehq/hoodie) - A backend for Offline First applications
 * [Hyperlog](https://github.com/mafintosh/hyperlog) - Merkle DAG that replicates based on scuttlebutt logs and causal linking
